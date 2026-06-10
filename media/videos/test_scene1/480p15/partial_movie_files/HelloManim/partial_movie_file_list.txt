@@ -1,3 +1,0 @@
-# This file is used internally by FFMPEG.
-file 'file:/home/nasir/manim-studio/media/videos/test_scene1/480p15/partial_movie_files/HelloManim/1584795214_3528707694_223132457.mp4'
-file 'file:/home/nasir/manim-studio/media/videos/test_scene1/480p15/partial_movie_files/HelloManim/4072820271_2844360058_735820423.mp4'
